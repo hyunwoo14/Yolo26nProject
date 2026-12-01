@@ -1,4 +1,4 @@
-# ESP32 MQTT 미니카 실험 프로그램
+# ESP32 미니카 MQTT 공격 실험 프로그램
 
 이 프로그램은 본인이 관리하는 테스트 네트워크에서 Raspberry Pi Mosquitto에 익명으로 연결하고, ESP32 코드와 같은 `car/cmd` 토픽에 `GO` 또는 `STOP`을 발행합니다. 기존 ESP32 코드는 수정하지 않습니다.
 
